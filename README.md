@@ -23,6 +23,12 @@ Gives AI assistants like **Claude Desktop** and **Claude Code** reliable, halluc
 
 [![esolat-mcp MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/zubir2k/esolat-mcp/badges/card.svg)](https://glama.ai/mcp/servers/zubir2k/esolat-mcp)
 
+<a href="https://makakami.com.my/app/esolat-mcp">
+  <img src="https://makakami.com.my/badge/esolat-mcp.svg"
+    alt="Listed on MakaKami"
+    width="150" height="40">
+</a>
+
 ## Tools
 
 The server registers three powerful tools that Claude can discover and call automatically:
